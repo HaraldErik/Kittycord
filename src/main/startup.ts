@@ -19,6 +19,7 @@ import { DATA_DIR, isLinux, SESSION_DATA_DIR } from "./constants";
 import { createFirstLaunchTour } from "./firstLaunch";
 import { initSocket } from "./ipcSocket";
 import { initKeybinds } from "./keybinds";
+import { initVoiceSocket } from "./kittyVoiceSocket";
 import { createWindows, mainWin, openDeepLink } from "./mainWindow";
 import { registerMediaPermissionsHandler } from "./mediaPermissions";
 import { findNvencDriverDir, NVENC_DRIVER_NAME } from "./nvenc";
@@ -164,6 +165,7 @@ function init() {
         registerMediaPermissionsHandler();
         initKeybinds();
         initSocket();
+        initVoiceSocket();
 
         bootstrap();
 

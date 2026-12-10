@@ -22,6 +22,17 @@ You can join our [discord server](https://equicord.org/discord) for commits, cha
 - Command-line flags to toggle microphone and deafen status (Linux)
 - Custom Arguments from [this PR](https://github.com/Equicord/Equibop/pull/46)
 
+## Kittycord Features
+
+Kittycord-only additions on top of Equibop (all in the Kittycord settings page):
+
+- **Kitty Stream Fixes**: sharper stream start and lower screenshare cost while gaming.
+- **NVIDIA NVENC Encoding** (experimental): encode screenshares on the GPU.
+- **Kitty Badges**: custom profile badges.
+- **Expose Voice Details Socket** (off by default): a local socket that lets status bars, widgets and scripts
+  show your current voice call (who is in it, who is speaking, mute/deafen) and toggle mute/deafen.
+  See [docs/voice-socket.md](docs/voice-socket.md).
+
 ## Equibop Arguments
 
 > [!NOTE]

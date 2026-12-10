@@ -17,6 +17,7 @@ import { DeveloperOptionsButton } from "./DeveloperOptions";
 import { DiscordBranchPicker } from "./DiscordBranchPicker";
 import { KittyBadgesSettings } from "./KittyBadges";
 import { KittyNvencToggle } from "./KittyNvencToggle";
+import { KittyVoiceSocketToggle } from "./KittyVoiceSocketToggle";
 import { NotificationBadgeToggle } from "./NotificationBadgeToggle";
 import { OutdatedVesktopWarning } from "./OutdatedVesktopWarning";
 import { Updater } from "./Updater";
@@ -77,6 +78,7 @@ const SettingsOptions: Record<string, Array<BooleanSetting | SettingsComponent>>
         }
     ],
     "Kitty Badges": [KittyBadgesSettings],
+    "Kitty Integrations": [KittyVoiceSocketToggle],
     "User Interface": [
         {
             key: "nativeTitleBar",

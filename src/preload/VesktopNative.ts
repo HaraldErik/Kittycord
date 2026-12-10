@@ -140,6 +140,10 @@ export const VesktopNative = {
         setVoiceCallState: (inCall: boolean) => invoke<void>(IpcEvents.VOICE_CALL_STATE_CHANGED, inCall)
     },
     voice: {
+        /** Kittycord: push the current voice call details to the main process (voice details socket) */
+        sendDetails: (details: import("shared/kittyVoiceSocket").VoiceDetails) =>
+            ipcRenderer.send(IpcEvents.VOICE_DETAILS_UPDATE, details),
+        getSocketPath: () => sendSync<string>(IpcEvents.GET_VOICE_SOCKET_PATH),
         onToggleSelfMute: (listener: (...args: any[]) => void) => {
             ipcRenderer.on(IpcEvents.TOGGLE_SELF_MUTE, listener);
         },
