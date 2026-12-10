@@ -15,6 +15,7 @@ export const DefaultEquibopSettings: Settings = {
     kittyPerformanceFix: true,
     kittyBadges: true,
     kittyNvenc: false,
+    kittyVoiceSocket: false,
     nativeTitleBar: process.platform !== "win32",
     staticTitle: false,
     enableMenu: false,

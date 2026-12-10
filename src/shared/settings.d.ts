@@ -33,6 +33,7 @@ export interface Settings {
     kittyPerformanceFix: boolean;
     kittyBadges: boolean;
     kittyNvenc: boolean;
+    kittyVoiceSocket: boolean;
     arRPC: boolean;
     appBadge: boolean;
     badgeOnlyForMentions: boolean;
