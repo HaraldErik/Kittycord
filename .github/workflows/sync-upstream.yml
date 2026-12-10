@@ -42,6 +42,8 @@ jobs:
                   if ! git merge upstream/main --no-edit -m "Merge upstream Equicord/Equibop"; then
                       # Only our own files may be auto-resolved (README); anything else needs a human.
                       git checkout --ours README.md 2>/dev/null && git add README.md || true
+                      # .github conflicts don't matter: our .github is restored wholesale below.
+                      git diff --name-only --diff-filter=U -- .github | xargs -r git rm -qf --ignore-unmatch
                       if [ -n "$(git diff --name-only --diff-filter=U)" ]; then
                           echo "::error::Unresolvable merge conflicts:"
                           git diff --name-only --diff-filter=U
